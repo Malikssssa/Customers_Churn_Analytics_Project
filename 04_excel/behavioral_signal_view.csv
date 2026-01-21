@@ -1,0 +1,4 @@
+churn_status,avg_inactivity_days,avg_engagement,avg_watch_time,avg_support_queries,avg_satisfaction
+"At Risk",810.91,6.01,3.37,3.10,5.99
+Churned,826.84,4.19,2.25,4.37,3.87
+Active,853.16,8.89,4.55,1.58,8.47

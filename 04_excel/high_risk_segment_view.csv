@@ -1,0 +1,136 @@
+region,subscription_plan,engagement_bucket,usage_bucket,total_users,churned_users,churn_rate
+"South America",Premium,Medium,Medium,17,8,0.471
+"South America",Standard,Medium,High,36,4,0.111
+Europe,Basic,Low,High,25,9,0.360
+Europe,Standard,Medium,Medium,15,5,0.333
+Asia,Standard,Medium,Medium,18,6,0.333
+"North America",Premium,High,Medium,12,3,0.250
+"South America",Standard,Low,High,26,7,0.269
+"North America",Basic,Low,High,19,4,0.211
+Africa,Premium,High,Medium,9,0,0.000
+"South America",Premium,Medium,High,14,7,0.500
+"North America",Standard,Medium,High,34,3,0.088
+Asia,Basic,High,Medium,12,0,0.000
+Asia,Basic,Low,Medium,15,8,0.533
+Africa,Basic,Low,High,30,7,0.233
+Asia,Basic,Low,High,15,4,0.267
+Asia,Standard,Medium,High,33,2,0.061
+Africa,Standard,Low,Medium,14,11,0.786
+"North America",Standard,Medium,Low,11,7,0.636
+Asia,Basic,Medium,High,27,1,0.037
+Europe,Standard,High,Medium,16,5,0.313
+Asia,Premium,Low,High,19,4,0.211
+"North America",Basic,Medium,High,33,7,0.212
+"North America",Basic,High,High,33,2,0.061
+"South America",Standard,High,Medium,19,2,0.105
+Europe,Premium,Medium,High,17,6,0.353
+"North America",Standard,Low,High,26,8,0.308
+Africa,Basic,High,High,22,1,0.045
+Europe,Basic,Low,Medium,19,12,0.632
+Europe,Premium,Medium,Low,8,5,0.625
+Africa,Basic,Medium,Low,8,5,0.625
+Asia,Standard,High,Medium,8,1,0.125
+Africa,Standard,High,Medium,17,3,0.176
+Asia,Premium,High,High,19,1,0.053
+Asia,Standard,High,High,19,1,0.053
+Asia,Basic,Medium,Medium,21,6,0.286
+Africa,Standard,Medium,Medium,19,8,0.421
+"South America",Standard,High,Low,8,1,0.125
+"South America",Basic,High,High,26,0,0.000
+"South America",Premium,Medium,Low,9,8,0.889
+Africa,Premium,Low,High,14,4,0.286
+Asia,Premium,Medium,Medium,17,9,0.529
+Asia,Basic,High,Low,6,0,0.000
+Africa,Premium,High,High,16,1,0.063
+"South America",Basic,Low,High,26,11,0.423
+Africa,Standard,Low,High,20,5,0.250
+"North America",Premium,High,High,13,0,0.000
+Europe,Standard,Low,High,18,7,0.389
+Africa,Standard,Medium,High,26,6,0.231
+Asia,Premium,Low,Low,5,4,0.800
+Europe,Standard,Medium,High,26,3,0.115
+"North America",Standard,High,High,25,2,0.080
+"South America",Premium,Low,Low,5,3,0.600
+Europe,Basic,Medium,High,28,4,0.143
+"South America",Basic,Medium,Medium,22,6,0.273
+Europe,Basic,High,Medium,21,2,0.095
+Europe,Basic,Medium,Medium,20,8,0.400
+Asia,Standard,Low,High,23,8,0.348
+Africa,Basic,Medium,Medium,19,6,0.316
+Africa,Basic,Low,Medium,11,6,0.545
+"South America",Standard,High,High,27,4,0.148
+"South America",Standard,Medium,Low,8,6,0.750
+"North America",Basic,Medium,Medium,19,8,0.421
+"South America",Basic,Medium,Low,11,6,0.545
+"North America",Standard,Medium,Medium,22,6,0.273
+"North America",Standard,High,Medium,15,3,0.200
+Asia,Premium,Medium,High,21,1,0.048
+"North America",Standard,High,Low,6,2,0.333
+"North America",Basic,Low,Medium,24,17,0.708
+Africa,Premium,Medium,High,19,2,0.105
+"South America",Basic,Low,Medium,18,11,0.611
+"South America",Basic,Medium,High,34,7,0.206
+Africa,Basic,Medium,High,26,6,0.231
+Asia,Standard,Low,Medium,6,2,0.333
+"North America",Basic,Medium,Low,7,2,0.286
+Europe,Basic,Medium,Low,7,4,0.571
+Europe,Standard,Low,Medium,13,12,0.923
+Africa,Standard,Medium,Low,11,10,0.909
+Asia,Premium,Low,Medium,13,10,0.769
+Africa,Basic,Low,Low,11,10,0.909
+Asia,Basic,High,High,27,1,0.037
+Africa,Standard,High,Low,8,1,0.125
+Europe,Basic,Low,Low,5,4,0.800
+"North America",Premium,Low,Medium,11,8,0.727
+Africa,Premium,Medium,Low,8,1,0.125
+"South America",Premium,High,Low,4,0,0.000
+Asia,Premium,High,Low,5,1,0.200
+"North America",Premium,Medium,High,22,4,0.182
+Europe,Premium,Medium,Medium,14,3,0.214
+"South America",Premium,Low,High,19,6,0.316
+Europe,Premium,Low,High,15,3,0.200
+"North America",Premium,Low,Low,5,2,0.400
+Europe,Premium,High,Medium,13,2,0.154
+"South America",Premium,High,Medium,8,1,0.125
+"North America",Premium,Medium,Medium,20,9,0.450
+Africa,Standard,Low,Low,5,5,1.000
+Europe,Basic,High,Low,9,3,0.333
+"South America",Standard,Low,Medium,19,13,0.684
+Africa,Premium,Medium,Medium,9,4,0.444
+"South America",Premium,High,High,18,0,0.000
+Europe,Premium,Low,Low,6,4,0.667
+"South America",Basic,Low,Low,7,6,0.857
+Europe,Standard,High,High,12,0,0.000
+"South America",Standard,Medium,Medium,23,7,0.304
+"South America",Basic,High,Medium,15,2,0.133
+Asia,Standard,Medium,Low,5,1,0.200
+"North America",Premium,Low,High,9,1,0.111
+"South America",Premium,Low,Medium,8,4,0.500
+Europe,Premium,Low,Medium,5,4,0.800
+"North America",Premium,Medium,Low,8,4,0.500
+Europe,Standard,Low,Low,9,8,0.889
+Africa,Basic,High,Low,11,3,0.273
+Europe,Standard,Medium,Low,7,5,0.714
+Africa,Basic,High,Medium,15,4,0.267
+Europe,Premium,High,Low,10,3,0.300
+"North America",Standard,Low,Low,3,3,1.000
+Africa,Premium,Low,Medium,10,6,0.600
+Europe,Premium,High,High,17,2,0.118
+"South America",Standard,Low,Low,4,2,0.500
+Africa,Standard,High,High,17,1,0.059
+"North America",Basic,High,Medium,16,3,0.188
+"North America",Basic,High,Low,6,4,0.667
+Asia,Basic,Low,Low,11,10,0.909
+"North America",Standard,Low,Medium,18,12,0.667
+Asia,Premium,High,Medium,17,3,0.176
+Europe,Basic,High,High,16,1,0.063
+Asia,Basic,Medium,Low,7,5,0.714
+Asia,Standard,Low,Low,8,8,1.000
+"South America",Basic,High,Low,5,3,0.600
+Europe,Standard,High,Low,6,3,0.500
+"North America",Premium,High,Low,3,2,0.667
+"North America",Basic,Low,Low,6,5,0.833
+Asia,Premium,Medium,Low,5,0,0.000
+Asia,Standard,High,Low,2,1,0.500
+Africa,Premium,High,Low,1,0,0.000
+Africa,Premium,Low,Low,1,1,1.000
